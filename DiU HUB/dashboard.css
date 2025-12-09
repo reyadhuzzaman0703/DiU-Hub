@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("logo.png");
+    background-size: cover;       
+    background-repeat: no-repeat;
+    background-attachment: fixed;  
+    background-position: center;
+    opacity: 0.95; 
+}
+
+
+body{
+    background: #e9ebee;
+}
+
+.navbar{
+    background: #1877f2;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar .menu a{
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar .menu a:hover{
+    text-decoration: underline;
+}
+
+.container{
+    width: 600px;
+    margin: 20px auto;
+}
+
+.head{
+    text-align: center;
+    color: #2b77da;
+}
+
+.search-box{
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input{
+    flex: 1000;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.search-btn{
+    background: #42b72a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.search-btn:hover{
+    background: #36a420;
+}
+
+.create-post{
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.create-post textarea{
+    width: 100%;
+    height: 80px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.post-btn{
+    background: #1877f2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.post-btn:hover{
+    background: #0f62d1;
+}
+
+.post{
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.post-header{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.time{
+    color: gray;
+    font-size: 14px;
+}
+
+.post-content{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.post-actions button{
+    background: #f0f2f5;
+    border: none;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.post-actions button:hover{
+    background: #d8dadf;
+}
+
+#search_results ul {
+    list-style: none;
+    padding: 0;
+}
+#search_results li {
+    padding: 5px 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+#search_results li:hover {
+    background-color: #f0f0f0;
+}
+
+.post {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    position: relative;
+}
+
+.comment_container {
+    display: none;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.comment_box textarea {
+    width: 100%;
+    height: 60px;
+    padding:5px;
+    resize:none;
+}
+
+.comment_list {
+    flex:1;
+    max-height:150px;
+    overflow-y:auto;
+    border:1px solid #ddd;
+    padding:5px;
+    border-radius:5px;
+}
+
+.single_comment {
+    margin-bottom:5px;
+    border-bottom:1px solid #eee;
+    padding-bottom:2px;
+}
